@@ -27,5 +27,10 @@
 			<location>https://montecarlo.hostingradio.ru/montecarlo96.aacp</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/montecarlo.jpg</image>
 		</track>
+		<track>
+			<title>Радио Монте-Карло СПБ</title>
+			<location>https://montecarloreg.hostingradio.ru/spb.montecarlo96.aacp</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/montecarlospb.jpg</image>
+		</track>
 	</trackList>
 </playlist>
