@@ -32,5 +32,10 @@
 			<location>https://montecarloreg.hostingradio.ru/spb.montecarlo96.aacp</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/montecarlospb.jpg</image>
 		</track>
+		<track>
+			<title>Авторадио</title>
+			<location>https://gpm.hostingradio.ru/gpm-avtoradio495.aacp</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/avtoradio.jpg</image>
+		</track>
 	</trackList>
 </playlist>
