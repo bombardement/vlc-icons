@@ -13,6 +13,11 @@
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/vera.jpg</image>
 		</track>
 		<track>
+			<title>Радио Радонеж</title>
+			<location>https://icecast-radonezh.cdnvideo.ru/rad128</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/radonezh.jpg</image>
+		</track>
+		<track>
 			<title>Умное Радио</title>
 			<location>https://umnoe.amgradio.ru/umnoe.aacp</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/umnoe.jpg</image>
