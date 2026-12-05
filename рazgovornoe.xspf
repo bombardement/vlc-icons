@@ -8,6 +8,11 @@
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/kultura.jpg</image>
 		</track>
 		<track>
+			<title>Радио Вера</title>
+			<location>https://radiovera.hostingradio.ru:8007/radiovera_128</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/vera.jpg</image>
+		</track>
+		<track>
 			<title>Умное Радио</title>
 			<location>https://hls.volna.top/radio/umnoe.m3u8</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/umnoe.jpg</image>
