@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns="http://xspf.org/ns/0/" version="1">
+	<title>Разное</title>
+	<trackList>
+		<track>
+			<title>Радио Культура</title>
+			<location>http://icecast.vgtrk.cdnvideo.ru/kulturafm_aac_64kbps</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/raznoe/kultur.jpg</image>
+		</track>
+		<track>
+			<title>Юмор ФМ</title>
+			<location>https://hls-01-gpm.hostingradio.ru/humorfm495/playlist.m3u8</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/raznoe/jumor_fm.jpg</image>
+		</track>
+</playlist>
