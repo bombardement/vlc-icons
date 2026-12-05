@@ -12,5 +12,10 @@
 			<location>https://rusradio.hostingradio.ru/rusradio128.mp3</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/russkoe_radio.jpg</image>
 		</track>
+		<track>
+			<title>Радио Шансон</title>
+			<location>https://chanson.hostingradio.ru:8041/chanson96.aacp</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/shanson.jpg</image>
+		</track>
 	</trackList>
 </playlist>
