@@ -28,6 +28,11 @@
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/skazka.jpg</image>
 		</track>
 		<track>
+			<title>Радио Книга</title>
+			<location>https://bookradio.hostingradio.ru:8069/fm</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/kniga.jpg</image>
+		</track>
+		<track>
 			<title>Юмор ФМ</title>
 			<location>https://hls-01-gpm.hostingradio.ru/humorfm495/playlist.m3u8</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/рazgovornoe/jumor_fm.jpg</image>
