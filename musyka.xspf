@@ -37,5 +37,10 @@
 			<location>https://gpm.hostingradio.ru/gpm-avtoradio495.aacp</location>
 			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/avtoradio.jpg</image>
 		</track>
+		<track>
+			<title>Радио Гордость</title>
+			<location>https://rgordost.hostingradio.ru/rgordost128.aacp</location>
+			<image>https://raw.githubusercontent.com/bombardement/vlc-icons/main/musyka/gordost.jpg</image>
+		</track>
 	</trackList>
 </playlist>
